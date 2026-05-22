@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Audio outputs & generated recordings
+static/audio/*.wav
+*.wav
+*.mp3
+
+# Log files
+*.log
+server_log.txt
+test_out.txt
+
+# OS database files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
